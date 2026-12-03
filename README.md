@@ -13,7 +13,7 @@ Building full-stack web apps, layered backends, and automated tooling with **Typ
 [Web Portfolio](https://sergiocamroig18.github.io) · [LinkedIn](https://www.linkedin.com/in/sergio-camacho-roig/) · [sergiocamroig18@gmail.com](mailto:sergiocamroig18@gmail.com)
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/en/01-profile.svg?v=f4ffe270" width="800" alt="SergioCamRoig18 — Profile Overview" /></a>
+  <a href="#hud-top"><img src="assets/en/01-profile.svg?v=0b4f4f2c" width="800" alt="SergioCamRoig18 — Profile Overview" /></a>
 </p>
 
 </div>
@@ -30,7 +30,7 @@ Building full-stack web apps, layered backends, and automated tooling with **Typ
 
 <p align="center">
   <a href="#hud-top"><img src="assets/en/02a-languages.svg?v=4fbfdd52" width="396" alt="Most Used Languages (30D Delta)" /></a>
-  <a href="#hud-top"><img src="assets/en/02b-weekly.svg?v=e438506e" width="396" alt="Weekly Activity Rhythm" /></a>
+  <a href="#hud-top"><img src="assets/en/02b-weekly.svg?v=1c6afefe" width="396" alt="Weekly Activity Rhythm" /></a>
 </p>
 
 <p align="center">
