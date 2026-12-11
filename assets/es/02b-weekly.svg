@@ -58,8 +58,8 @@
 <g class="fade" style="animation-delay: 60ms">
       <text x="28" y="63" font-size="11.5" font-weight="500" letter-spacing="0.05em" fill="#9AA4B2">LUN</text>
       <rect x="68" y="55" width="262" height="9" fill="rgba(0, 0, 0, 0.42)" stroke="rgba(255,255,255,0.20)" stroke-width="1"/>
-      <rect x="69" y="56" width="109" height="7" fill="#D8DEE6" class="grow"/>
-      <text x="370" y="63" text-anchor="end" font-size="11.5" font-weight="500" fill="#EEF1F5">28</text>
+      <rect x="69" y="56" width="113" height="7" fill="#D8DEE6" class="grow"/>
+      <text x="370" y="63" text-anchor="end" font-size="11.5" font-weight="500" fill="#EEF1F5">29</text>
     </g>
 <g class="fade" style="animation-delay: 105ms">
       <text x="28" y="83" font-size="11.5" font-weight="500" letter-spacing="0.05em" fill="#9AA4B2">MAR</text>
@@ -82,8 +82,8 @@
 <g class="fade" style="animation-delay: 240ms">
       <text x="28" y="143" font-size="11.5" font-weight="500" letter-spacing="0.05em" fill="#9AA4B2">VIE</text>
       <rect x="68" y="135" width="262" height="9" fill="rgba(0, 0, 0, 0.42)" stroke="rgba(255,255,255,0.20)" stroke-width="1"/>
-      <rect x="69" y="136" width="147" height="7" fill="#D8DEE6" class="grow"/>
-      <text x="370" y="143" text-anchor="end" font-size="11.5" font-weight="500" fill="#EEF1F5">38</text>
+      <rect x="69" y="136" width="186" height="7" fill="#D8DEE6" class="grow"/>
+      <text x="370" y="143" text-anchor="end" font-size="11.5" font-weight="500" fill="#EEF1F5">48</text>
     </g>
 <g class="fade" style="animation-delay: 285ms">
       <text x="28" y="163" font-size="11.5" font-weight="500" letter-spacing="0.05em" fill="#9AA4B2">SÁB</text>
