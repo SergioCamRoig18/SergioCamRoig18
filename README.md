@@ -13,7 +13,7 @@ Building full-stack web apps, layered backends, and automated tooling with **Typ
 [Web Portfolio](https://sergiocamroig18.github.io) · [LinkedIn](https://www.linkedin.com/in/sergio-camacho-roig/) · [sergiocamroig18@gmail.com](mailto:sergiocamroig18@gmail.com)
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/en/01-profile.svg?v=192fcef6" width="800" alt="SergioCamRoig18 — Profile Overview" /></a>
+  <a href="#hud-top"><img src="assets/en/01-profile.svg?v=cb1952d5" width="800" alt="SergioCamRoig18 — Profile Overview" /></a>
 </p>
 
 </div>
@@ -29,8 +29,8 @@ Building full-stack web apps, layered backends, and automated tooling with **Typ
 <div align="center">
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/en/02a-languages.svg?v=78c738e0" width="396" alt="Most Used Languages (30D Delta)" /></a>
-  <a href="#hud-top"><img src="assets/en/02b-weekly.svg?v=2e8f7efb" width="396" alt="Weekly Activity Rhythm" /></a>
+  <a href="#hud-top"><img src="assets/en/02a-languages.svg?v=2b3efb08" width="396" alt="Most Used Languages (30D Delta)" /></a>
+  <a href="#hud-top"><img src="assets/en/02b-weekly.svg?v=46c68f7b" width="396" alt="Weekly Activity Rhythm" /></a>
 </p>
 
 <p align="center">
