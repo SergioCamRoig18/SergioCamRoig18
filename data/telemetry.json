@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T00:34:43.999Z",
+  "generatedAt": "2026-12-16T01:54:38.573Z",
   "source": "graphql",
   "user": {
     "login": "SergioCamRoig18",
@@ -9,7 +9,7 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/128100992?s=64&u=70ec6fdffeae02651adfeeac75706d57af6ce9be&v=4"
   },
   "metrics": {
-    "commits12m": 302,
+    "commits12m": 318,
     "repositories": 5,
     "pullRequests": 12,
     "activeDaysPercent": 21,
@@ -20,42 +20,42 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 429654,
-      "percent": 31.5,
+      "bytes": 463049,
+      "percent": 32.3,
       "color": "#f1e05a",
-      "delta30d": -30.7
+      "delta30d": -29.9
     },
     {
       "name": "CSS",
-      "bytes": 355039,
-      "percent": 26,
+      "bytes": 377581,
+      "percent": 26.3,
       "color": "#663399",
-      "delta30d": -10.7
-    },
-    {
-      "name": "HTML",
-      "bytes": 293570,
-      "percent": 21.5,
-      "color": "#e34c26",
-      "delta30d": 21.1
+      "delta30d": -10.4
     },
     {
       "name": "TypeScript",
-      "bytes": 285745,
+      "bytes": 299240,
       "percent": 20.9,
       "color": "#3178c6",
       "delta30d": 20.2
+    },
+    {
+      "name": "HTML",
+      "bytes": 293510,
+      "percent": 20.5,
+      "color": "#e34c26",
+      "delta30d": 20.1
     }
   ],
   "weekly": [
     {
       "dayIndex": 0,
-      "count": 30,
+      "count": 32,
       "isPeak": false
     },
     {
       "dayIndex": 1,
-      "count": 39,
+      "count": 53,
       "isPeak": false
     },
     {
