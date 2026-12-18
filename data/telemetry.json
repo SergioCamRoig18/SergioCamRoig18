@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T12:23:48.990Z",
+  "generatedAt": "2026-12-18T11:58:59.778Z",
   "source": "graphql",
   "user": {
     "login": "SergioCamRoig18",
@@ -9,10 +9,10 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/128100992?s=64&u=70ec6fdffeae02651adfeeac75706d57af6ce9be&v=4"
   },
   "metrics": {
-    "commits12m": 318,
+    "commits12m": 334,
     "repositories": 5,
     "pullRequests": 12,
-    "activeDaysPercent": 21,
+    "activeDaysPercent": 22,
     "bestStreakDays": 18,
     "totalStars": 0,
     "memberSince": 2023
@@ -55,32 +55,32 @@
     },
     {
       "dayIndex": 1,
-      "count": 53,
+      "count": 55,
       "isPeak": false
     },
     {
       "dayIndex": 2,
-      "count": 43,
+      "count": 47,
       "isPeak": false
     },
     {
       "dayIndex": 3,
-      "count": 51,
+      "count": 52,
       "isPeak": false
     },
     {
       "dayIndex": 4,
-      "count": 48,
+      "count": 49,
       "isPeak": false
     },
     {
       "dayIndex": 5,
-      "count": 41,
+      "count": 45,
       "isPeak": false
     },
     {
       "dayIndex": 6,
-      "count": 70,
+      "count": 75,
       "isPeak": true
     }
   ],
