@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T11:58:59.778Z",
+  "generatedAt": "2026-12-20T11:39:09.153Z",
   "source": "graphql",
   "user": {
     "login": "SergioCamRoig18",
@@ -23,28 +23,28 @@
       "bytes": 463049,
       "percent": 32.3,
       "color": "#f1e05a",
-      "delta30d": -13.5
+      "delta30d": -5.2
     },
     {
       "name": "CSS",
       "bytes": 377581,
       "percent": 26.3,
       "color": "#663399",
-      "delta30d": -17.9
+      "delta30d": -10.9
     },
     {
       "name": "TypeScript",
       "bytes": 299240,
       "percent": 20.9,
       "color": "#3178c6",
-      "delta30d": 11.2
+      "delta30d": -4.2
     },
     {
       "name": "HTML",
       "bytes": 293510,
       "percent": 20.5,
       "color": "#e34c26",
-      "delta30d": 20.2
+      "delta30d": 20.3
     }
   ],
   "weekly": [
