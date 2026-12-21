@@ -28,7 +28,7 @@ Desarrollo aplicaciones web full-stack, backends por capas y herramientas automa
 <div align="center">
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/es/02a-languages.svg?v=c327ad6a" width="396" alt="Lenguajes Más Usados (Variación 30D)" /></a>
+  <a href="#hud-top"><img src="assets/es/02a-languages.svg?v=73627688" width="396" alt="Lenguajes Más Usados (Variación 30D)" /></a>
   <a href="#hud-top"><img src="assets/es/02b-weekly.svg?v=834b8f53" width="396" alt="Ritmo Semanal" /></a>
 </p>
 
