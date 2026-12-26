@@ -340,5 +340,14 @@
       "CSS": 24.4,
       "HTML": 19
     }
+  },
+  {
+    "date": "2026-12-26",
+    "percentages": {
+      "JavaScript": 29.8,
+      "TypeScript": 26.8,
+      "CSS": 24.4,
+      "HTML": 19
+    }
   }
 ]
