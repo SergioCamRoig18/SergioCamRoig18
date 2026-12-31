@@ -12,7 +12,7 @@ Desarrollo aplicaciones web full-stack, backends por capas y herramientas automa
 [Portfolio Web](https://sergiocamroig18.github.io) · [LinkedIn](https://www.linkedin.com/in/sergio-camacho-roig/) · [sergiocamroig18@gmail.com](mailto:sergiocamroig18@gmail.com)
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/es/01-profile.svg?v=5baa52a0" width="800" alt="SergioCamRoig18 — Perfil General" /></a>
+  <a href="#hud-top"><img src="assets/es/01-profile.svg?v=33003935" width="800" alt="SergioCamRoig18 — Perfil General" /></a>
 </p>
 
 </div>
@@ -28,8 +28,8 @@ Desarrollo aplicaciones web full-stack, backends por capas y herramientas automa
 <div align="center">
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/es/02a-languages.svg?v=0dc0c980" width="396" alt="Lenguajes Más Usados (Variación 30D)" /></a>
-  <a href="#hud-top"><img src="assets/es/02b-weekly.svg?v=3ec8d07b" width="396" alt="Ritmo Semanal" /></a>
+  <a href="#hud-top"><img src="assets/es/02a-languages.svg?v=1d6e387c" width="396" alt="Lenguajes Más Usados (Variación 30D)" /></a>
+  <a href="#hud-top"><img src="assets/es/02b-weekly.svg?v=c198c4db" width="396" alt="Ritmo Semanal" /></a>
 </p>
 
 <p align="center">
