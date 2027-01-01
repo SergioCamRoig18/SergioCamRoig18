@@ -394,5 +394,14 @@
       "CSS": 22.7,
       "HTML": 12.3
     }
+  },
+  {
+    "date": "2027-01-01",
+    "percentages": {
+      "TypeScript": 36.8,
+      "JavaScript": 28.3,
+      "CSS": 22.7,
+      "HTML": 12.3
+    }
   }
 ]
