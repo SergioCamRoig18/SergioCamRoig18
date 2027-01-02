@@ -29,7 +29,7 @@ Building full-stack web apps, layered backends, and automated tooling with **Typ
 <div align="center">
 
 <p align="center">
-  <a href="#hud-top"><img src="assets/en/02a-languages.svg?v=743904fb" width="396" alt="Most Used Languages (30D Delta)" /></a>
+  <a href="#hud-top"><img src="assets/en/02a-languages.svg?v=d9a6ec22" width="396" alt="Most Used Languages (30D Delta)" /></a>
   <a href="#hud-top"><img src="assets/en/02b-weekly.svg?v=f672c4f7" width="396" alt="Weekly Activity Rhythm" /></a>
 </p>
 
